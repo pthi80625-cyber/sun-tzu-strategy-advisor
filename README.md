@@ -1,3 +1,6 @@
+![License](https://img.shields.io/badge/license-MIT-green)
+![Codex Skill](https://img.shields.io/badge/Codex-Skill-blue)
+![Version](https://img.shields.io/badge/version-v1.0-orange)
 # Sun Tzu Strategy Advisor
 
 ## 孙子兵法战略决策顾问
